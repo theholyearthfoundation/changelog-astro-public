@@ -78,7 +78,7 @@ New file in `changelog/`, filename `YYYY-MM-DD-short-slug.md`:
 title: "Plain-language title"
 date: "YYYY-MM-DD"
 priority: "P1-high" # P0-critical, P1-high, P2-medium (default), P3-low or P4-normal
-time: "14:30" # optional, HH:MM 24-hour: orders entries of the same day
+time: "14:30" # required from 15 December 2026: HH:MM, 24 hours, New York time; the build stops without it
 repo: "iamoneself" # which project this entry belongs to
 who: "Christopher W" # first name + last initial; see PEOPLE in astro/src/lib/people.ts
 ---
